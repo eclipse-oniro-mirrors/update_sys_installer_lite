@@ -25,7 +25,7 @@ extern "C" {
 #endif /* End of #ifdef __cplusplus */
 
 #define PARTITION_NAME_LENGTH   16
-#define PARTITION_ERROR         -1
+#define PARTITION_ERROR         (-1)
 #define PARTITION_INFO_COMP     1    /* The info component of ota package. */
 #define SIGN_RSA2048_LEN       256
 #define SIGN_RSA3072_LEN       384
